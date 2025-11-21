@@ -88,6 +88,10 @@ class PageCard01 extends StatelessWidget {
                 ),
               ),
             ),
+            Card(
+              clipBehavior: Clip.hardEdge,
+              child: Text("card dengan clip", style: TextStyle(fontSize: 18.0)),
+            ),
           ],
         ),
       ),
