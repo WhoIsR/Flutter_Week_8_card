@@ -47,6 +47,7 @@ class PageCard01 extends StatelessWidget {
                 style: TextStyle(fontSize: 18.0),
               ),
             ),
+            const SizedBox(height: 10),
             Card(
               color: Colors.purple,
               shape: RoundedRectangleBorder(
@@ -56,6 +57,18 @@ class PageCard01 extends StatelessWidget {
                 padding: const EdgeInsets.all(8.0),
                 child: Text(
                   "Card dengan Shape",
+                  style: TextStyle(fontSize: 18.0),
+                ),
+              ),
+            ),
+            const SizedBox(height: 10),
+            Card(
+              margin: EdgeInsets.all(16.0),
+              color: Colors.teal,
+              child: Padding(
+                padding: const EdgeInsets.all(8.0),
+                child: Text(
+                  "Card dengan Margin",
                   style: TextStyle(fontSize: 18.0),
                 ),
               ),
