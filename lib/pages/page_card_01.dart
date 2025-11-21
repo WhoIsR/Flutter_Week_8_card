@@ -21,6 +21,32 @@ class PageCard01 extends StatelessWidget {
               ),
               child: Text("Dudung", style: TextStyle(fontSize: 18.0)),
             ),
+            Card(
+              elevation: 8,
+              color: Colors.green,
+              child: Text(
+                "Tinggi bayangan Shadow",
+                style: TextStyle(fontSize: 18.0),
+              ),
+            ),
+            const SizedBox(height: 16),
+            Container(
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(10.0),
+                color: Colors.orange,
+                boxShadow: [
+                  BoxShadow(
+                    color: Colors.black26,
+                    blurRadius: 7,
+                    offset: Offset(0, 3),
+                  ),
+                ],
+              ),
+              child: Text(
+                "Tinggi bayangan Shadow",
+                style: TextStyle(fontSize: 18.0),
+              ),
+            ),
           ],
         ),
       ),
