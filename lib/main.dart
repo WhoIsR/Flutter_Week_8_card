@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
         useMaterial3: true,
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepOrange),
       ),
-      home: const card1(),
+      home: const PageCard01(),
       debugShowCheckedModeBanner: false,
     );
   }
