@@ -14,7 +14,13 @@ class PageCard01 extends StatelessWidget {
               color: Colors.blue,
               child: Text("Ujang", style: TextStyle(fontSize: 18.0)),
             ),
-            Container(),
+            Container(
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(10.0),
+                color: Colors.red,
+              ),
+              child: Text("Dudung", style: TextStyle(fontSize: 18.0)),
+            ),
           ],
         ),
       ),
