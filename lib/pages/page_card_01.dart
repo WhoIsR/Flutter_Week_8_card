@@ -73,6 +73,21 @@ class PageCard01 extends StatelessWidget {
                 ),
               ),
             ),
+            Card(
+              color: Colors.brown,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(20.0),
+                side: BorderSide(color: Colors.red, width: 10.0),
+              ),
+              borderOnForeground: false,
+              child: Padding(
+                padding: const EdgeInsets.all(8.0),
+                child: Text(
+                  "Border tidak menimpa konen",
+                  style: TextStyle(fontSize: 18.0),
+                ),
+              ),
+            ),
           ],
         ),
       ),
