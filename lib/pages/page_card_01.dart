@@ -278,7 +278,6 @@ class PageCard01 extends StatelessWidget {
               ),
             ),
             SizedBox(height: 20),
-
             Card(
               elevation: 10,
               shape: RoundedRectangleBorder(
@@ -293,12 +292,34 @@ class PageCard01 extends StatelessWidget {
                     gradient: LinearGradient(
                       begin: Alignment.topLeft,
                       end: Alignment.bottomRight,
-                      colors: const [
+                      colors: [
                         Color(0xFF0E2A4A),
                         Color(0xFF1F3B5E),
                         Color(0xFF315B86),
                       ],
                     ),
+                  ),
+                  padding: EdgeInsets.all(20.0),
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        children: const [
+                          Icon(
+                            Icons.credit_card,
+                            color: Colors.white70,
+                            size: 32,
+                          ),
+                          Icon(
+                            Icons.contactless,
+                            color: Colors.white54,
+                            size: 32,
+                          ),
+                        ],
+                      ),
+                    ],
                   ),
                 ),
               ),
