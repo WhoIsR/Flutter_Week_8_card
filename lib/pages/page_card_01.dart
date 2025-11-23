@@ -109,7 +109,7 @@ class PageCard01 extends StatelessWidget {
                         fontWeight: FontWeight.bold,
                       ),
                     ),
-                    SizedBox(height: 12),
+                    SizedBox(),
                     Text(
                       'Aku adalah bayang yang berjalan perlahan di tepi waktu, menyimpan luka dan harapan dalam satu napas, dan tetap maju meski dunia tak selalu berpihak pada langkah sekecil ini.',
                       style: TextStyle(
@@ -128,6 +128,8 @@ class PageCard01 extends StatelessWidget {
               shadowColor: Colors.red,
               clipBehavior: Clip.antiAlias,
               child: Container(
+                height: 350,
+                width: 490,
                 decoration: const BoxDecoration(
                   gradient: LinearGradient(
                     begin: Alignment.topRight,
