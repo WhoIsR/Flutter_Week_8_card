@@ -319,6 +319,15 @@ class PageCard01 extends StatelessWidget {
                           ),
                         ],
                       ),
+                      Text(
+                        "2509 0511 2315 0172",
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 20.0,
+                          letterSpacing: 2.0,
+                          fontWeight: FontWeight.w500,
+                        ),
+                      ),
                     ],
                   ),
                 ),
