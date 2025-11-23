@@ -11,11 +11,8 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: "Nim: 1123150172, Radja",
-      theme: ThemeData(
-        useMaterial3: true,
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepOrange),
-      ),
+      title: "Latihan Card Flutter",
+      theme: ThemeData(primarySwatch: Colors.blue),
       home: const PageCard01(),
       debugShowCheckedModeBanner: false,
     );
