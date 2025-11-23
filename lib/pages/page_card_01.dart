@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 class PageCard01 extends StatelessWidget {
   const PageCard01({super.key});
@@ -323,10 +324,78 @@ class PageCard01 extends StatelessWidget {
                         "2509 0511 2315 0172",
                         style: TextStyle(
                           color: Colors.white,
-                          fontSize: 20.0,
+                          fontSize: 26.0,
                           letterSpacing: 2.0,
                           fontWeight: FontWeight.w500,
                         ),
+                      ),
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        crossAxisAlignment: CrossAxisAlignment.end,
+                        children: [
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                "Radja Satrio ",
+                                style: TextStyle(
+                                  fontSize: 18.0,
+                                  color: Colors.white,
+                                ),
+                              ),
+                              SizedBox(height: 6),
+                              Row(
+                                children: [
+                                  Column(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
+                                    children: [
+                                      Text(
+                                        "Expiry Date",
+                                        style: TextStyle(
+                                          fontSize: 10.0,
+                                          color: Colors.white.withOpacity(0.7),
+                                        ),
+                                      ),
+                                      SizedBox(height: 2),
+                                      Text(
+                                        "24/2000",
+                                        style: TextStyle(
+                                          fontSize: 16.0,
+                                          fontWeight: FontWeight.bold,
+                                          color: Colors.white,
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                  SizedBox(width: 20),
+                                  Column(
+                                    crossAxisAlignment:
+                                        CrossAxisAlignment.start,
+                                    children: [
+                                      Text(
+                                        "CVV",
+                                        style: TextStyle(
+                                          fontSize: 10.0,
+                                          color: Colors.white.withOpacity(0.7),
+                                        ),
+                                      ),
+                                      SizedBox(height: 2),
+                                      Text(
+                                        "2509",
+                                        style: TextStyle(
+                                          fontSize: 16.0,
+                                          fontWeight: FontWeight.bold,
+                                          color: Colors.white,
+                                        ),
+                                      ),
+                                    ],
+                                  ),
+                                ],
+                              ),
+                            ],
+                          ),
+                        ],
                       ),
                     ],
                   ),
