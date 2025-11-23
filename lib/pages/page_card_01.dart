@@ -286,8 +286,8 @@ class PageCard01 extends StatelessWidget {
               ),
               clipBehavior: Clip.antiAlias,
               child: SizedBox(
-                height: 200,
-                width: double.infinity,
+                height: 250,
+                width: 390,
                 child: Container(
                   decoration: BoxDecoration(
                     gradient: LinearGradient(
@@ -324,7 +324,7 @@ class PageCard01 extends StatelessWidget {
                         "2509 0511 2315 0172",
                         style: TextStyle(
                           color: Colors.white,
-                          fontSize: 26.0,
+                          fontSize: 28.0,
                           letterSpacing: 2.0,
                           fontWeight: FontWeight.w500,
                         ),
@@ -419,6 +419,15 @@ class PageCard01 extends StatelessWidget {
                                     ),
                                   ),
                                 ],
+                              ),
+                              SizedBox(height: 20),
+                              Text(
+                                "Mastercard",
+                                style: TextStyle(
+                                  fontSize: 16.0,
+                                  fontWeight: FontWeight.bold,
+                                  color: Colors.white,
+                                ),
                               ),
                             ],
                           ),
